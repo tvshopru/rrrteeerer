@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="http://epg.it999.ru/edem.xml.gz"
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tvshopru/rrrteeerer/main/promo/logo.jpg" group-title="ИНФО",20.12.2026 15:39
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tvshopru/rrrteeerer/main/promo/logo.jpg" group-title="ИНФО",20.12.2026 15:47
 https://raw.githubusercontent.com/tvshopru/rrrteeerer/main/promo/update/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tvshopru/rrrteeerer/main/promo/logo.jpg" group-title="ИНФО",Telegram: @iptv_zz
 https://raw.githubusercontent.com/tvshopru/rrrteeerer/main/promo/telegram/index.m3u8
